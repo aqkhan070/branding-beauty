@@ -13,7 +13,7 @@ import { BookSection } from "@/components/book/BookSection";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Beauty, Connected Beautifully — Salon Ecosystem Case Study" },
+      { title: "Beauty Hub" },
       { name: "description", content: "Case study: a multi-salon beauty ecosystem with mobile app, web app, admin panel and customer services, all in sync." },
       { property: "og:title", content: "Beauty, Connected Beautifully — Case Study" },
       { property: "og:description", content: "How we built a connected multi-salon booking and management ecosystem." },
@@ -29,7 +29,11 @@ function Index() {
     <main>
       <SmoothScroll />
       <header className="fixed inset-x-0 top-0 z-50 flex items-center justify-between px-6 py-5">
-        <span className="font-display type-card">Beauty<em className="text-rose">Hub</em></span>
+        <img
+          src="/images/logo/BeautyHub-logo.png"
+          alt="Beauty Hub"
+          className="h-[42px] w-auto object-contain"
+        />
         <nav className="type-nav glass absolute left-1/2 hidden -translate-x-1/2 gap-6 rounded-full px-5 py-2 md:flex">
           {([["ecosystem", "Ecosystem"], ["journey", "Journey"]] as const).map(([id, l]) => <button key={id} onClick={() => scrollToId(id)} className="hover:text-rose">{l}</button>)}
         </nav>
