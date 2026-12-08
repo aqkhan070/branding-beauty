@@ -9,6 +9,7 @@ import { Integrations } from "@/components/case/Integrations";
 import { Showcase } from "@/components/case/Showcase";
 import { Finale } from "@/components/case/Finale";
 import { BookSection } from "@/components/book/BookSection";
+import { WhatsAppFab } from "@/components/case/WhatsAppFab";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -47,6 +48,7 @@ function Index() {
       <Showcase />
       <Finale />
       <BookSection />
+      <WhatsAppFab />
     </main>
   );
 }
